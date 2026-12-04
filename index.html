@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Celestin Munyaneza | Full Stack Developer Portfolio</title>
+
+    <meta name="description" content="Portfolio of Celestin Munyaneza, a full stack developer and mentor in Kigali, Rwanda, building with React, TypeScript, Node.js, FastAPI and machine learning." />
+    <meta name="keywords" content="Celestin Munyaneza, full stack developer, React developer, TypeScript, Node.js, FastAPI, portfolio, Kigali, Rwanda" />
+    <meta name="author" content="Celestin Munyaneza" />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#0a1020" />
+
+    <link rel="canonical" href="https://munyanezacelestin22.vercel.app/" />
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Celestin Munyaneza | Full Stack Developer Portfolio" />
+    <meta property="og:description" content="Explore my React, TypeScript, Node.js and machine learning projects." />
+    <meta property="og:image" content="/celestin.png" />
+    <meta property="og:url" content="https://munyanezacelestin22.vercel.app/" />
+    <meta property="og:type" content="website" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Celestin Munyaneza | Full Stack Developer" />
+    <meta name="twitter:description" content="React, TypeScript, Node.js and ML developer portfolio" />
+    <meta name="twitter:image" content="/celestin.png" />
+
+    <!-- Icons -->
+    <link rel="icon" type="image/png" href="/celestin.png" />
+    <link rel="apple-touch-icon" href="/celestin.png" />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Figtree:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Apply the saved theme before first paint to avoid a flash -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('portfolio-theme');
+          var theme = saved === 'light' || saved === 'dark'
+            ? saved
+            : (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+          document.documentElement.setAttribute('data-theme', theme);
+          document.documentElement.style.colorScheme = theme;
+        } catch (e) { /* storage unavailable: keep the default theme */ }
+      })();
+    </script>
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Celestin Munyaneza",
+      "url": "https://munyanezacelestin22.vercel.app/",
+      "image": "https://munyanezacelestin22.vercel.app/celestin.png",
+      "sameAs": [
+        "https://github.com/Celestinmunyaneza22",
+        "https://www.linkedin.com/in/munyaneza-celestin-7b34b5123/"
+      ],
+      "jobTitle": "Full Stack Developer"
+    }
+    </script>
+    <meta name="google-site-verification" content="4BOPch0Be-YY2j-z0OXeqLeLh0vGWsxU3scD4HE_vjw" />
+  </head>
+
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
